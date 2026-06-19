@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dhinushyaa | Portfolio</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: #0d1117;
+      color: #e6edf3;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .hero {
+      text-align: center;
+      padding: 60px 20px;
+    }
+    .hero h1 {
+      font-size: 3rem;
+      background: linear-gradient(135deg, #58a6ff, #bc8cff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      margin-bottom: 1rem;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      color: #8b949e;
+      max-width: 500px;
+      margin: 0 auto 2rem;
+    }
+    .badges {
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+      flex-wrap: wrap;
+      margin-bottom: 2.5rem;
+    }
+    .badge {
+      background: #161b22;
+      border: 1px solid #30363d;
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-size: 0.9rem;
+      color: #58a6ff;
+    }
+    .cta {
+      display: inline-block;
+      background: linear-gradient(135deg, #238636, #1a7f37);
+      color: #fff;
+      padding: 12px 32px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: opacity 0.2s;
+    }
+    .cta:hover { opacity: 0.85; }
+    footer {
+      margin-top: 60px;
+      color: #484f58;
+      font-size: 0.85rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero">
+    <h1>Hi, I'm Dhinushyaa</h1>
+    <p>MSc AI Student &bull; Software Developer &bull; Based in Cork, Ireland</p>
+    <div class="badges">
+      <span class="badge">Python</span>
+      <span class="badge">Machine Learning</span>
+      <span class="badge">Flask</span>
+      <span class="badge">SQL</span>
+      <span class="badge">Cloud & DevOps</span>
+    </div>
+    <a class="cta" href="https://github.com/dhinushyaa">View my GitHub</a>
+  </div>
+  <footer>&copy; 2026 Dhinushyaa &mdash; Built with GitHub Pages</footer>
+</body>
+</html>
